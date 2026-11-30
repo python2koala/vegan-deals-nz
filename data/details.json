@@ -119,6 +119,56 @@
   "name": "the natural chip company corn snacks veggie straws lightly salted",
   "packClaim": "Delicious light and crunchy snacks made with potato, kale and tomato. 100% natural, all vegetarian and seasoned with delicious flavours, the Natural Chip Co. Veggie Straws are a great tasting alternative to regular potato chips.,  100% natural, Cooked in sunflower oil, Less than 100 calories per serve, Made with potato, kale & tomato, New Zealand made, No added MSG, No artificial colours or flavours, No GMO, Real ingredients - real flavour, Vegetarian"
  },
+ "179075": {
+  "allergens": "Contains caffeine",
+  "brand": "coca-cola",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Colour (150d), Food Acid (338), Flavour, Caffeine.",
+  "mayContain": "",
+  "name": "coca-cola soft drink coke",
+  "packClaim": "A Quality Product of The Coca-Cola Company, Classic Coke Taste, Perfect for drinking on the go, having with a meal or relaxing at home, Serve Drink Cold for Maximum Refreshment, Soft Drink Bottle 2.25L"
+ },
+ "179076": {
+  "allergens": "Contains caffeine, Contains phenylalanine",
+  "brand": "coca-cola",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Colour (150d), Food Acids (338, 330), Sweeteners (951, 950), Flavour, Caffeine.",
+  "mayContain": "",
+  "name": "coca-cola soft drink diet coke",
+  "packClaim": "2.25L Soft Drink, A Quality Product of The Coca-Cola Company, Diet Coke Light Taste, Perfect for drinking on the go, having with a meal or relaxing with at home, Sugar Free"
+ },
+ "179077": {
+  "allergens": "",
+  "brand": "sprite",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Food Acids (330, 331), Fl avour, Preservative (211).",
+  "mayContain": "",
+  "name": "sprite lemonade lemon lime",
+  "packClaim": "2.25L Soft Drink, Great with meals, Hit of refreshment, Lemon-lime flavour, NO , No added colours"
+ },
+ "179078": {
+  "allergens": "",
+  "brand": "fanta",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated water, sugar, food acids (330, 331), fl avour, preservative (202), sweeteners (950, 955), antioxidant (300), colour (110).",
+  "mayContain": "",
+  "name": "fanta soft drink orange",
+  "packClaim": "2.25L Soft Drink, Bold fruity taste, Bring home flavour, Made with natural flavours, Natural , Orange Flavour"
+ },
+ "179083": {
+  "allergens": "",
+  "brand": "lift",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Lemon Juice from Concentr ate (5%), Flavour, Food Acids (330, 331), Preserva tive (202), Mineral Salt (452), Antioxidant (300), Colour (102).",
+  "mayContain": "",
+  "name": "lift soft drink lemon",
+  "packClaim": "2.25L Soft Drink, Made With 5% Lemon Juice, Perfect for drinking with friends, Refreshing, Zesty Lemon Taste, Sparkling Lemon Fruit Drink, With 5%"
+ },
  "179839": {
   "allergens": "",
   "brand": "twinings",
@@ -289,6 +339,16 @@
   "name": "coca cola soft drink zero sugar",
   "packClaim": "A Quality Product of The Coca-Cola Company, Perfect for drinking on the go, having with a meal or relaxing at home, Real Coke Taste with Zero Sugar, Serve Drink Cold for Maximum Refreshment, Soft Drink Multipack Cans 18 x 330mL"
  },
+ "229608": {
+  "allergens": "Contains caffeine, Contains phenylalanine",
+  "brand": "coca-cola",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated water, colour (150d), food acids (338, 331), sweeteners (951, 950), flavour, caffeine.",
+  "mayContain": "",
+  "name": "coca-cola soft drink zero sugar",
+  "packClaim": "A Quality Product of The Coca-Cola Company, Perfect for drinking on the go, having with a meal or relaxing at home, Real Coke Taste with Zero Sugar, Serve Drink Cold for Maximum Refreshment, Soft Drink Bottle 2.25L"
+ },
  "239028": {
   "allergens": "Peanuts, Sulphites, Cashew",
   "brand": "hubbards amazing",
@@ -419,6 +479,76 @@
   "name": "bell black tea bags kenya bold",
   "packClaim": "80 tea bags, Blended in NZ Since 1898 - Feel alive flavour, Bold by name, bolder by nature! This is the tea to wake you up and get your senses firing. rich, strong & full of flavour - it's made for us New Zealand! Discovered by our master blenders growing in the fertile volcanic soils of Kenya, the tea is brought back here and specially blended with Ceylon tea for our unique taste-buds., Sourced from the great rift of kenya & ceylon. Full-bodied & bold flavour., This is feel alive flavour at its best. New Zealand, We are a member of ethical tea partnership improving the lives of tea workers and their environment.; Ethical Tea Partnership; RainForest Alliance People & Nature"
  },
+ "267557": {
+  "allergens": "",
+  "brand": "sunrice",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "White Jasmine Rice",
+  "mayContain": "",
+  "name": "sunrice jasmine rice ",
+  "packClaim": "Australian owned since 1950\t, Cholesterol free\t, Delicately aromatic and fluffy, ideal for Thai cuisine, Gluten free\t, Long, slender, fragrant grains define this classic rice variety. When cooked, the grains display a delicate fragrance. Jasmine is the preferred rice in Southeast Asian cooking."
+ },
+ "270191": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Reconstituted Pineapple Juice (100%), Natural Flavour, Vitamin (C)",
+  "mayContain": "",
+  "name": "mccoy fruit juice pineapple",
+  "packClaim": "No artificial colours, artificial flavours or preservatives, Real simple - we source quality fruit to deliver the Real McCoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
+ },
+ "270207": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Water, Reconstituted Grapefruit Juice (30%) (Water, Grapefruit Juice Concentrate, Vitamin (C)), Sugar, Acidity Regulator (Citric Acid), Stabiliser (Pectin), Natural Flavours , Antioxidant (Ascorbic Acid), Natural Colour (Lycopene)",
+  "mayContain": "",
+  "name": "mccoy fruit drink ruby red grapefruit",
+  "packClaim": "1x vit C - one serving of the Real McCoy ruby red grapefruit drink provides the daily recommended dietary intake of vitamin C., No artificial colours, artificial flavours or preservatives, Premium fruit drink, Real simple - we source quality fruit to deliver the Real McCoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
+ },
+ "270210": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Water, Reconstituted Cranberry Juice (18%) (Water, Cranberry Juice Concentrate, Vitamin (C)), Sugar, Acidity Regulator (Citric Acid), Natural Flavours , Antioxidant (Ascorbic Acid)",
+  "mayContain": "",
+  "name": "mccoy fruit drink real cranberry",
+  "packClaim": "No artificial colours, artificial flavours or added preservatives, We source quality fruit to deliver the real Mccoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
+ },
+ "270219": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Reconstituted Tomato Juice (98%), Sugar, Salt, Acidity Regulator (Citric Acid), Vitamin (C)",
+  "mayContain": "",
+  "name": "mccoy tomato juice ",
+  "packClaim": "1x vit C - one serving of the real McCoy tomato juice provides the daily recommended dietary intake of vitamin C., Made with NZ tomatoes, No artificial colours, artificial flavours or preservatives, Real simple - we source quality fruit to deliver the real McCoy taste. It's up to you how you enjoy it."
+ },
+ "270221": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Reconstituted Grape Juice (100%), Natural Flavour, Vitamin (C)",
+  "mayContain": "",
+  "name": "mccoy fruit juice dark grape",
+  "packClaim": "2x vit C - one serving of the Real McCoy dark grape juice provides twice the daily recommended dietary intake of vitamin C., No artificial colours, artificial flavours or added preservatives, Red meat sauce, We source quality fruit to deliver the real Mccoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
+ },
+ "270246": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Reconstituted Orange Juice (100%), Natural Flavours , Vitamin (C)",
+  "mayContain": "",
+  "name": "mccoy fruit juice orange",
+  "packClaim": "2x vit C - one serving of the Real McCoy orange juice provides twice the daily recommended dietary intake of vitamin C., No artificial colours, artificial flavours or preservatives, Orange, beetroot & carrot blast, Real simple - we source quality fruit to deliver the Real Mccoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
+ },
  "270252": {
   "allergens": "",
   "brand": "keri",
@@ -449,6 +579,36 @@
   "name": "keri juice co. fruit drink apple orange & mango",
   "packClaim": "1L Bottle, Apple, Orange and Mango Fruit Drink, Excellent Source of , Excellent Source of Vitamin C, NO , No Preservatives, Serve Cold for Maximum Refreshment"
  },
+ "270377": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Concentrated Tomatoes (Contains 137g of Tomatoes per 100g or 21g of Tomatoes per 15g serve), Sugar, Salt, Food Acid (Acetic Acid), Spices, Natural Flavours. Contains 86% Concentrated Tomatoes.",
+  "mayContain": "",
+  "name": "wattie's tomato sauce lite reduced salt ",
+  "packClaim": "No Added Artificial Colour;No Added Artificial Flavour;No Added Preservatives;"
+ },
+ "270378": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Concentrated Tomatoes (Contains 126g of Tomatoes per 100g or 19g of Tomatoes per 15g serve), Sugar, Salt, Food Acid (Acetic Acid), Spices, Natural Flavours. Contains 81% Concentrated Tomatoes.",
+  "mayContain": "",
+  "name": "wattie's tomato sauce ",
+  "packClaim": "No Added Artificial Flavour;No Added Artificial Colour;No Added Preservatives;"
+ },
+ "271598": {
+  "allergens": "Contains Caffeine",
+  "brand": "pepsi",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Colour  (150d), Food Acid (338), Caffeine, Flavours",
+  "mayContain": "",
+  "name": "pepsi soft drink cola",
+  "packClaim": ""
+ },
  "271600": {
   "allergens": "Contains Caffeine, Contains Phenylalanine",
   "brand": "pepsi max",
@@ -458,6 +618,36 @@
   "mayContain": "",
   "name": "pepsi max soft drink cola max",
   "packClaim": "Low joule cola., Max taste zero sugar"
+ },
+ "271603": {
+  "allergens": "Phenylketonurics: contains Phenylalanine",
+  "brand": "7 up",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Food Acids (330, 296, 331), Flavour, Sweetener (951), Preservative (211)",
+  "mayContain": "",
+  "name": "7 up soft drink light lemonade",
+  "packClaim": "No Caffeine, No Colour, No Sugar"
+ },
+ "271605": {
+  "allergens": "Contains Caffeine",
+  "brand": "mountain dew",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Reconstituted Orange Juice, Food Acids (330, 331), Flavours (Citrus, Cola), Preservatives (211, 202), Caffeine, Colour  (102)",
+  "mayContain": "",
+  "name": "mountain dew soft drink ",
+  "packClaim": "Citrus flavoured cola drink"
+ },
+ "271636": {
+  "allergens": "Contains phenylalanine",
+  "brand": "sprite",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Food Acids (330, 331), Flavour, Sweeteners (951, 950), Preservative (211).",
+  "mayContain": "",
+  "name": "sprite lemonade lemon lime no sugar",
+  "packClaim": "Hit of refreshment, Lemon-lime flavour, NO , No added colours, Soft Drink Bottle 2.25L, ZERO , Zero Sugar"
  },
  "271637": {
   "allergens": "Contains phenylalanine",
@@ -741,6 +931,16 @@
   "name": "moccona instant coffee classic medium roast",
   "packClaim": "Experience the smooth taste of Moccona Classic Medium Roast, with its full-bodied flavour and rich aroma., Freeze dried instant coffee, Medium roast"
  },
+ "334369": {
+  "allergens": "Gluten",
+  "brand": "so good",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "INGREDIENTS: Filtered water, milled oats (9%), veg etable oils (sunflower, canola), minerals (phospho rus, calcium), natural flavour, golden syrup, salt , antioxidant (ascorbic acid), vitamins (B12, A, B 2, D, B1). All ingredients are of non-animal origi",
+  "mayContain": "Wheat",
+  "name": "so good oat milk extra creamy",
+  "packClaim": "LACTOSE FREE"
+ },
  "341456": {
   "allergens": "Gluten, Soy, Wheat",
   "brand": "lotus biscoff",
@@ -762,6 +962,16 @@
   "mayContain": "Egg, Milk, Tree Nuts",
   "name": "ritz mini crackers munching original",
   "packClaim": ""
+ },
+ "346918": {
+  "allergens": "Contains Caffeine",
+  "brand": "mountain dew",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Food Acids (330, 331), Flavours (Citrus, Berry & Cola), Preservative (211), Caffeine, Colours (129, 102)",
+  "mayContain": "",
+  "name": "mountain dew soft drink code red",
+  "packClaim": "Berry/citrus flavoured cola drink, With a rush of berry flavour"
  },
  "34936": {
   "allergens": "Sulphites, Gluten, Wheat",
@@ -802,6 +1012,16 @@
   "mayContain": "",
   "name": "sunrice white rice premium long grain",
   "packClaim": "Gluten free, Light and fluffy, ideal for classic Chinese dishes and hearty favourites, Long, slender grains define this classic rice variety. When cooked the grains remain separate producing a rice that is light, fluffy and perfect for absorbing the flavours of your cooking. Long Grain is the ideal partner to your favourite casserole or stir fry, or try something adventurous like a spicy jambalaya from the deep south of America., SunRice - Australian owned since 1950"
+ },
+ "381680": {
+  "allergens": "Contains Caffeine",
+  "brand": "mountain dew",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Food Acids (330, 331, 300), Flavours (Orange, Other Citrus, Cola), Preservative (211), Caffeine, Colour  (110)",
+  "mayContain": "",
+  "name": "mountain dew soft drink live wire",
+  "packClaim": "With a blast of orange flavour"
  },
  "386526": {
   "allergens": "Soy",
@@ -1813,6 +2033,16 @@
   "name": "sunrice white rice calrose medium grain",
   "packClaim": "Australian owned since 1950, Gluten free, Rice is a gluten and cholesterol free food, Soft, tender and absorbent grains, suited to a wide variety of cuisines, The medium sized grains are round, tender and lock in moisture, qualities favoured in Middle Eastern, Korean and Spanish cuisines. With a tendency to cling together, Medium Grain Rice is also a great choice for delicious desserts."
  },
+ "740703": {
+  "allergens": "Contains Caffeine",
+  "brand": "mountain dew",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Carbonated Water, Sugar, Food Acids (330, 296, 331, 300), Flavours (Passionfruit, Citrus, Cola), Preservative (211), Caffeine, Colours (102, 110)",
+  "mayContain": "",
+  "name": "mountain dew soft drink passionfruit frenzy",
+  "packClaim": "Passionfruit/citrus flavoured cola drink"
+ },
  "746171": {
   "allergens": "",
   "brand": "heartland",
@@ -2422,6 +2652,26 @@
   "mayContain": "",
   "name": "twinings fruit tea lemon & ginger",
   "packClaim": ""
+ },
+ "956934": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Water, Sugar, Reconstituted Pomegranate Juice (7.5%) (Water, Pomegranate Juice Concentrate, Vitamin (C)), Acidity Regulator (Citric Acid), Natural Colour (Anthocyanin), Natural Flavour, Antioxidant (Ascorbic Acid)",
+  "mayContain": "",
+  "name": "mccoy fruit drink pomegranate",
+  "packClaim": "No artificial colours, artificial flavours or preservatives, Premium fruit drink, Real simple – we source quality fruit to deliver the Real McCoy taste. It’s up to you how you enjoy it.; NZBC Compliance Standard"
+ },
+ "957004": {
+  "allergens": "",
+  "brand": "mccoy",
+  "descriptionVegan": [],
+  "fetched": "2026-11-30",
+  "ingredients": "Reconstituted Pink Lady Apple Juice (100%), Natural Flavour, Vitamin (C), Acidity Regulator (Malic Acid)",
+  "mayContain": "",
+  "name": "mccoy fruit juice pink lady apple",
+  "packClaim": "2x vit C - one serving of the Real McCoy Pink Lady® apple juice provides twice the daily recommended dietary intake of vitamin C., No artificial colours, artificial flavours or preservatives, Premium fruit juice, Real simple - we source quality fruit to deliver the Real McCoy taste. It's up to you how you enjoy it., We source quality fruit to deliver the real McCoy taste. It's up to you how you enjoy it.; NZBC Compliance Standard"
  },
  "96215": {
   "allergens": "",
