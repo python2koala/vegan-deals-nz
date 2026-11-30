@@ -353,6 +353,66 @@
    "status": "no",
    "url": "https://www.remedydrinks.com/blogs/news/are-remedy-drinks-vegan"
   },
+  "179075": {
+   "brand": "Coca-Cola",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Coca-Cola Soft Drink Coke 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "179076": {
+   "brand": "Coca-Cola",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Diet Coke Soft Drink 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "179077": {
+   "brand": "Sprite",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Sprite Lemonade Lemon Lime 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "179078": {
+   "brand": "Fanta",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Fanta Orange Soft Drink 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "179083": {
+   "brand": "Lift",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Lift Lemon Soft Drink 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "179839": {
    "brand": "Twinings",
    "cat": "c",
@@ -674,6 +734,18 @@
    "name": "Coke Zero Sugar Soft Drink 18 Pack",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "229608": {
+   "brand": "Coca-Cola",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Coca-Cola Zero Sugar Soft Drink 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -1029,6 +1101,18 @@
    "status": "no",
    "url": ""
   },
+  "267557": {
+   "brand": "SunRice",
+   "cat": "p",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "SunRice Jasmine Rice 1kg",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "267944": {
    "brand": "Copper Kettle",
    "cat": "s",
@@ -1040,6 +1124,78 @@
    "src": "Open Food Facts",
    "status": "verified",
    "url": "https://world.openfoodfacts.org/product/9400566004534/copper-kettle-chips-sea-salt"
+  },
+  "270191": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Pineapple Fruit Juice 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270207": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Ruby Red Grapefruit Fruit Drink 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270210": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Real Cranberry Fruit Drink 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270219": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Tomato Juice 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270221": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Dark Grape Fruit Juice 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270246": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Orange Fruit Juice 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
   },
   "270252": {
    "brand": "Keri",
@@ -1077,6 +1233,42 @@
    "status": "no",
    "url": ""
   },
+  "270377": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Wattie's Tomato Sauce Lite Reduced Salt 560g",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "270378": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Wattie's Tomato Sauce Refill 575g",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271598": {
+   "brand": "Pepsi",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Pepsi Cola Soft Drink 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "271600": {
    "brand": "Pepsi Max",
    "cat": "d",
@@ -1086,6 +1278,42 @@
    "name": "Soft Drink Cola Max",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "271603": {
+   "brand": "7 Up",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "7 Up Light Lemonade 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271605": {
+   "brand": "Mountain Dew",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Mountain Dew Soft Drink 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271636": {
+   "brand": "Sprite",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Sprite Lemonade Lemon Lime No Sugar 2.25L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -1581,6 +1809,18 @@
    "status": "verified",
    "url": "https://www.bluebird.co.nz/faqs"
   },
+  "334369": {
+   "brand": "Sanitarium",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "So Good Oat Milk Extra Creamy 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "341456": {
    "brand": "Lotus",
    "cat": "s",
@@ -1602,6 +1842,18 @@
    "name": "Mini Crackers Munching Original",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "346918": {
+   "brand": "Mountain Dew",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Mountain Dew Code Red 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -1700,6 +1952,18 @@
    "src": "Ceres Organics (manufacturer)",
    "status": "verified",
    "url": "https://ceres.co.nz/products/11688-organic-chickpeas-garbanzo-beans-400g"
+  },
+  "381680": {
+   "brand": "Mountain Dew",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Mountain Dew Live Wire 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
   },
   "384925": {
    "brand": "Farrah's",
@@ -3181,6 +3445,18 @@
    "status": "no",
    "url": ""
   },
+  "6078052": {
+   "brand": "Sanitarium",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "So Good Coconut Milk Barista 1L",
+   "note": "PAK'nSAVE NZ labels Sanitarium So Good Barista Coconut Milk \"Vegan friendly\"; ingredients list no animal products.",
+   "src": "PAK'nSAVE",
+   "status": "verified",
+   "url": "https://www.paknsave.co.nz/shop/product/5344521_ea_000pns"
+  },
   "6078427": {
    "brand": "Forty Thieves",
    "cat": "p",
@@ -4106,6 +4382,18 @@
    "name": "White Rice Calrose Medium Grain",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "740703": {
+   "brand": "Mountain Dew",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "Mountain Dew Passionfruit Frenzy 1.5L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -5360,6 +5648,30 @@
    "src": "Red Seal (manufacturer)",
    "status": "verified",
    "url": "https://www.redseal.global/nz/our-products/tea-blends/"
+  },
+  "956934": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Pomegranate Fruit Drink 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "957004": {
+   "brand": "McCoy",
+   "cat": "d",
+   "checked": "2026-11-30",
+   "flags": [],
+   "mayContain": "",
+   "name": "McCoy Pink Lady Apple Fruit Juice 1L",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
   },
   "96215": {
    "brand": "McCain",
