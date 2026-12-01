@@ -123,6 +123,30 @@
    "status": "caution",
    "url": "https://world.openfoodfacts.org/product/9300652809985/oat-milk-sanitarium-so-good"
   },
+  "123966": {
+   "brand": "Gatorade",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "No Sugar Sports Drink Glacier Freeze",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "124322": {
+   "brand": "Gatorade",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Sports Drink No Sugar Berry",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "124742": {
    "brand": "Remedy",
    "cat": "d",
@@ -1353,6 +1377,18 @@
    "status": "no",
    "url": ""
   },
+  "271669": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Soda With A Twist Of Lemon",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "271671": {
    "brand": "Sprite",
    "cat": "d",
@@ -1389,6 +1425,78 @@
    "status": "no",
    "url": ""
   },
+  "271713": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Indian Tonic Water",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271715": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Ginger Ale",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271717": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Lemonade",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271718": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Diet Indian Tonic Water",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271722": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Soda Water",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271724": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Drink Mixers Diet Ginger Ale",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "271725": {
    "brand": "Fanta",
    "cat": "d",
@@ -1408,6 +1516,18 @@
    "flags": [],
    "mayContain": "",
    "name": "Soft Drink Lemon & Paeroa Zero Sugar",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "271759": {
+   "brand": "Schweppes",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Ginger Beer",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
@@ -1482,6 +1602,54 @@
    "name": "Ridgies Chips Ready Salted",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "279288": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Pasta Sauce Original",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "279291": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Pasta Sauce Garden Vegetable",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "279296": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Pasta Sauce Garlic",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "279301": {
+   "brand": "Wattie's",
+   "cat": "p",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Pasta Sauce Tomato & Herb",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -2989,6 +3157,42 @@
    "status": "no",
    "url": ""
   },
+  "6055293": {
+   "brand": "ours.",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Fruit Drink Apple Spritz",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "6055294": {
+   "brand": "ours.",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Fruit Drink Lemon Pop",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "6055354": {
+   "brand": "ours.",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Fruit Drink Feijoa Fizz",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
   "6055411": {
    "brand": "Natureland",
    "cat": "s",
@@ -2998,6 +3202,18 @@
    "name": "Baby Snacks Freeze Dried Apple",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
    "src": "",
+   "status": "no",
+   "url": ""
+  },
+  "6055512": {
+   "brand": "ours.",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Fruit Drink Blackcurrant Burst",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -4816,6 +5032,30 @@
    "src": "Farrah's (manufacturer)",
    "status": "verified",
    "url": "https://www.farrahs.co.nz/faqs"
+  },
+  "799681": {
+   "brand": "Gatorade",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Sports Drink Blue Bolt",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
+  },
+  "799682": {
+   "brand": "Gatorade",
+   "cat": "d",
+   "checked": "2026-12-01",
+   "flags": [],
+   "mayContain": "",
+   "name": "Sports Drink Fierce Berry",
+   "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
+   "src": "Woolworths NZ listing (pack claim)",
+   "status": "no",
+   "url": ""
   },
   "800973": {
    "brand": "Olina's",
