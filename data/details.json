@@ -39,6 +39,26 @@
   "name": "stoke ginger beer classic",
   "packClaim": "Gluten free.; Non-alcoholic; New Zealand family owned; Brewed using ginger, lemon juice and a dash of cinnamon for good measure.; A new generation of premium, hand crafted beverages from the family who pioneered craft brewing in New Zealand.; Our classic ginger beer is hand crafted with the same passion, attention to detail and creative fair that we dedicate to all our beverages. As second generation brewers we're respectful of tradition and never compromise on quality.; Real ingredients"
  },
+ "123966": {
+  "allergens": "",
+  "brand": "gatorade",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Water, Food Acids (330, 331), Sodium Chloride, Monopotassium Phosphate, Modified Starch (1450), Sweeteners (955, 950), Flavour, Colour  (133)",
+  "mayContain": "",
+  "name": "gatorade no sugar sports drink glacier freeze",
+  "packClaim": "Electrolytes + no sugar, Electrolytes for enhanced hydration helps replace what you lose in sweat, No sugar, Rehydrate replenish"
+ },
+ "124322": {
+  "allergens": "",
+  "brand": "gatorade",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Water, Food Acids (330, 331), Flavour, Sodium Chloride, Monopotassium Phosphate, Sweeteners (955, 950), Modified Starch (1450), Colour  (129)",
+  "mayContain": "",
+  "name": "gatorade sports drink no sugar berry",
+  "packClaim": "During exercise drink between 200ml-1000ml per hour. Fluid and carbohydrate replacement needs will differ by individual., Electrolytes + no sugar, Electrolytes for enhanced hydration helps replace what you lose in sweat, Formulated beverage, Rehydrate replenish"
+ },
  "138398": {
   "allergens": "Flour tortillas: Contains Gluten",
   "brand": "farrah's",
@@ -679,6 +699,16 @@
   "name": "just juice bubbles soft drink tropical with lemonade",
   "packClaim": "50% fruit juice + 50% lemonade, Escape to the tropics 50% fruit juice  50% lemonade is de bubblier tropical taste, No artificial colours, No artificial flavours, The 50% juice may fall to the bottom, tip gently to mix.; NZBC Compliance Standard"
  },
+ "271669": {
+  "allergens": "",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sugar, Lemon Juice from Concentr ate (4.5%), Flavour, Preservative (202), Colour (C arthamus Extract).",
+  "mayContain": "",
+  "name": "schweppes drink mixers soda with a twist of lemon",
+  "packClaim": "1.5L Soft Drink, Crisp Refreshing Flavour, Enjoy Straight or as a Mixer, Great for Entertaining, Soda Water with a Twist of Lemon"
+ },
  "271671": {
   "allergens": "",
   "brand": "sprite",
@@ -709,6 +739,66 @@
   "name": "lift soft drink diet lemon",
   "packClaim": "1.5L Soft Drink, Made With 5% Lemon Juice, Perfect for drinking with friends, Refreshing, Zesty Lemon Taste, Sparkling Lemon Fruit Drink, With 5%"
  },
+ "271713": {
+  "allergens": "Contains quinine",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour, Quinine",
+  "mayContain": "",
+  "name": "schweppes drink mixers indian tonic water",
+  "packClaim": "1.5L Soft Drink, Contains Quinine, Enjoy Straight or as a Mixer, Great for Entertaining, Tonic Water"
+ },
+ "271715": {
+  "allergens": "Contains soybean",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour (contains soybean), Colours (150d, 110), Preservat ive (202).",
+  "mayContain": "",
+  "name": "schweppes drink mixers ginger ale",
+  "packClaim": "1.5L Soft Drink, Dry Ginger Ale, Enjoy Straight or as a Mixer, Great for Entertaining, With Real Ginger"
+ },
+ "271717": {
+  "allergens": "",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour.",
+  "mayContain": "",
+  "name": "schweppes lemonade ",
+  "packClaim": "1.5L Soft Drink, Dry Lemonade, Enjoy Straight or as a Mixer, Great for Entertaining, Refreshing Flavours"
+ },
+ "271718": {
+  "allergens": "Contains phenylalanine, Contains quinine",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Food Acids (330, 331), Flavour, Sweeteners (951, 950), Preservative (202), Quinine .",
+  "mayContain": "",
+  "name": "schweppes drink mixers diet indian tonic water",
+  "packClaim": "1.5L Soft Drink, Contains Quinine, Diet Tonic Water, Enjoy Straight or as a Mixer, Sugar Free"
+ },
+ "271722": {
+  "allergens": "",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sodium Bicarbonate.",
+  "mayContain": "",
+  "name": "schweppes drink mixers soda water",
+  "packClaim": "1.5L Soft Drink, Enjoy Straight or as a Mixer, Great for Entertaining, Refreshing Flavours, Soda Water"
+ },
+ "271724": {
+  "allergens": "Contains phenylalanine, Contains soybean",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Food Acids (330, 331), Flavour, Sweeteners (951, 950), Colours (150d, 110), Preser vative (202).",
+  "mayContain": "",
+  "name": "schweppes drink mixers diet ginger ale",
+  "packClaim": "1.5L Soft Drink, Diet Dry Ginger Ale, Enjoy Straight or as a Mixer, Great for Entertaining, No Sugar"
+ },
  "271725": {
   "allergens": "",
   "brand": "fanta",
@@ -728,6 +818,16 @@
   "mayContain": "",
   "name": "l&p soft drink lemon & paeroa zero sugar",
   "packClaim": "Drink cold with mates, Enjoy with fish and chips, Great lemony kiwi taste with zero sugar, Perfect sharing pack, World Famous in New Zealand"
+ },
+ "271759": {
+  "allergens": "Contains: gluten.",
+  "brand": "schweppes",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Water, Sugar, Brewed Ginger (0.25%), Food Acid (330), Flavour, Preservative (202), Antioxidant (300), Colour (150d).",
+  "mayContain": "",
+  "name": "schweppes ginger beer ",
+  "packClaim": "1.5L Soft Drink, Enjoy Straight or as a Mixer, Ginger Beer, Great for Entertaining, Refreshing Flavours"
  },
  "272779": {
   "allergens": "",
@@ -768,6 +868,46 @@
   "mayContain": "Milk, Soy",
   "name": "eta ridgies chips ready salted",
   "packClaim": "Cooked in sunflower oil, Deep Ridges bold flavour, Eta Ridgies are bold in flavour, packed into the deepest of ridges. When you open a bag, you'll be surprised by how many mates turn up! So don't hold back, open the pack and feed the mateship. Free mates with every pack, Gluten free, New Zealand made, No added MSG, No artificial colours or flavours, Vegetarian"
+ },
+ "279288": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Tomato Pure (90%), Onion, Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano, Basil), Food Acid (Citric Acid). Contains a total of 96% vegetables.",
+  "mayContain": "",
+  "name": "wattie's pasta sauce original",
+  "packClaim": "No Added Preservatives;No Added Flavours;"
+ },
+ "279291": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Tomato Pure (83%), Garden Vegetables (13%) (Onion, Celery, Courgettes, Red Capsicum), Sugar, Maize Starch, Salt, Seasoning Blend, Herbs, Food Acid (Citric Acid).",
+  "mayContain": "",
+  "name": "wattie's pasta sauce garden vegetable",
+  "packClaim": "No Added Flavours;No Added Preservatives;"
+ },
+ "279296": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Tomato Pure (88%), Onion, Garlic (3.0%), Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano), Food Acid (Citric Acid).Contains a total of 96% vegetables.",
+  "mayContain": "",
+  "name": "wattie's pasta sauce garlic",
+  "packClaim": "No Added Preservatives;No Added Flavours;"
+ },
+ "279301": {
+  "allergens": "",
+  "brand": "wattie's",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Tomato Pure (90%), Onion, Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano), Food Acid (Citric Acid).  Contains a total of 96% vegetables.",
+  "mayContain": "",
+  "name": "wattie's pasta sauce tomato & herb",
+  "packClaim": "No Added Artificial Flavour;No Added Preservatives;"
  },
  "279904": {
   "allergens": "May contain: Milk, Wheat, Gluten",
@@ -1429,6 +1569,36 @@
   "name": "delmaine tomatoes slow roasted",
   "packClaim": ""
  },
+ "6055293": {
+  "allergens": "",
+  "brand": "ours.",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Juice from Concentrate (Apple 51%), Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Burnt Sugar Syrup, Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+  "mayContain": "",
+  "name": "ours. fruit drink apple spritz",
+  "packClaim": ""
+ },
+ "6055294": {
+  "allergens": "",
+  "brand": "ours. bubbly",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Carbonated Lemon Juice from Concentrate (99%), Nat ural Flavour, Acidity Regulator (Malic Acid), Anti oxidant (Ascorbic Acid)",
+  "mayContain": "",
+  "name": "ours. bubbly fruit drink lemon pop",
+  "packClaim": ""
+ },
+ "6055354": {
+  "allergens": "",
+  "brand": "ours.",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Juice from Concentrate 51% ((Apple 50%), (Feijoa 1%)) Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+  "mayContain": "",
+  "name": "ours. fruit drink feijoa fizz",
+  "packClaim": ""
+ },
  "6055411": {
   "allergens": "",
   "brand": "natureland",
@@ -1437,6 +1607,16 @@
   "ingredients": "Apple (100%)\nManufactured in a facility that also handles milk.",
   "mayContain": "Milk",
   "name": "natureland baby snacks freeze dried apple",
+  "packClaim": ""
+ },
+ "6055512": {
+  "allergens": "",
+  "brand": "ours.",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Juice from Concentrate 51% ((Apple 43%), (Blackcurrant 8%)) Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+  "mayContain": "",
+  "name": "ours. fruit drink blackcurrant burst",
   "packClaim": ""
  },
  "6057985": {
@@ -2276,6 +2456,26 @@
   "mayContain": "",
   "name": "mutti tomatoes baby roma",
   "packClaim": "100% Italian, Whole datterini tomatoes in tomato juice"
+ },
+ "799681": {
+  "allergens": "",
+  "brand": "gatorade",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Water, Sucrose, Glucose, Food Acids (330, 331), Monopotassium Phosphate, Sodium Chloride, Flavour, Colour  (133)",
+  "mayContain": "",
+  "name": "gatorade sports drink blue bolt",
+  "packClaim": "Flavoured electrolyte drink, Gatorade - the #1 sports drink on the planet, Official hydration partner of the All Blacks, Rehydrate, replenish, refuel, Scientifically formulated to help replace what you lose when you sweat - Fluids and electrolytes to promote rehydration; Carbohydrates to refuel working muscles; The only sports drink backed by over 50 years of scientific research"
+ },
+ "799682": {
+  "allergens": "",
+  "brand": "gatorade",
+  "descriptionVegan": [],
+  "fetched": "2026-12-01",
+  "ingredients": "Water, Sucrose, Glucose, Food Acids (330, 331), Monopotassium Phosphate, Sodium Chloride, Flavour, Colours (129, 133)",
+  "mayContain": "",
+  "name": "gatorade sports drink fierce berry",
+  "packClaim": "During at least 60 minutes of strenuous exercise, drink between 200ml-1000ml per hour. Fluid and carbohydrate replacement needs will differ by individual., Flavoured electrolyte drink, Scientifically formulated to help replace what you lose in sweat - Fluids to help replace what you sweat out; Electrolytes to aid in rehydration, The sports drink backed by over 50 years of scientific research"
  },
  "800973": {
   "allergens": "Contains Sesame, May contain Milk",

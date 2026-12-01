@@ -13,7 +13,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "Contains quinine",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour, Quinine",
+    "mayContain": "",
+    "name": "schweppes drink mixers indian tonic water",
+    "packClaim": "1.5L Soft Drink, Contains Quinine, Enjoy Straight or as a Mixer, Great for Entertaining, Tonic Water"
+   }
   },
   {
    "code": "271722",
@@ -23,7 +32,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sodium Bicarbonate.",
+    "mayContain": "",
+    "name": "schweppes drink mixers soda water",
+    "packClaim": "1.5L Soft Drink, Enjoy Straight or as a Mixer, Great for Entertaining, Refreshing Flavours, Soda Water"
+   }
   },
   {
    "code": "271718",
@@ -33,7 +51,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "Contains phenylalanine, Contains quinine",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Food Acids (330, 331), Flavour, Sweeteners (951, 950), Preservative (202), Quinine .",
+    "mayContain": "",
+    "name": "schweppes drink mixers diet indian tonic water",
+    "packClaim": "1.5L Soft Drink, Contains Quinine, Diet Tonic Water, Enjoy Straight or as a Mixer, Sugar Free"
+   }
   },
   {
    "code": "271759",
@@ -43,7 +70,16 @@
    "size": "1.5L",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "Contains: gluten.",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sugar, Brewed Ginger (0.25%), Food Acid (330), Flavour, Preservative (202), Antioxidant (300), Colour (150d).",
+    "mayContain": "",
+    "name": "schweppes ginger beer ",
+    "packClaim": "1.5L Soft Drink, Enjoy Straight or as a Mixer, Ginger Beer, Great for Entertaining, Refreshing Flavours"
+   }
   },
   {
    "code": "271717",
@@ -53,7 +89,16 @@
    "size": "1.5L",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour.",
+    "mayContain": "",
+    "name": "schweppes lemonade ",
+    "packClaim": "1.5L Soft Drink, Dry Lemonade, Enjoy Straight or as a Mixer, Great for Entertaining, Refreshing Flavours"
+   }
   },
   {
    "code": "271715",
@@ -63,7 +108,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "Contains soybean",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sugar, Food Acid (330), Flavour (contains soybean), Colours (150d, 110), Preservat ive (202).",
+    "mayContain": "",
+    "name": "schweppes drink mixers ginger ale",
+    "packClaim": "1.5L Soft Drink, Dry Ginger Ale, Enjoy Straight or as a Mixer, Great for Entertaining, With Real Ginger"
+   }
   },
   {
    "code": "6055354",
@@ -73,7 +127,16 @@
    "size": "1.5L",
    "pct": 35,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "ours.",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Juice from Concentrate 51% ((Apple 50%), (Feijoa 1%)) Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+    "mayContain": "",
+    "name": "ours. fruit drink feijoa fizz",
+    "packClaim": ""
+   }
   },
   {
    "code": "271669",
@@ -83,7 +146,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Sugar, Lemon Juice from Concentr ate (4.5%), Flavour, Preservative (202), Colour (C arthamus Extract).",
+    "mayContain": "",
+    "name": "schweppes drink mixers soda with a twist of lemon",
+    "packClaim": "1.5L Soft Drink, Crisp Refreshing Flavour, Enjoy Straight or as a Mixer, Great for Entertaining, Soda Water with a Twist of Lemon"
+   }
   },
   {
    "code": "271724",
@@ -93,7 +165,16 @@
    "size": "1.5L bottLe",
    "pct": 33,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "Contains phenylalanine, Contains soybean",
+    "brand": "schweppes",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Water, Food Acids (330, 331), Flavour, Sweeteners (951, 950), Colours (150d, 110), Preser vative (202).",
+    "mayContain": "",
+    "name": "schweppes drink mixers diet ginger ale",
+    "packClaim": "1.5L Soft Drink, Diet Dry Ginger Ale, Enjoy Straight or as a Mixer, Great for Entertaining, No Sugar"
+   }
   },
   {
    "code": "6055293",
@@ -103,7 +184,16 @@
    "size": "1.5L",
    "pct": 35,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "ours.",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Juice from Concentrate (Apple 51%), Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Burnt Sugar Syrup, Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+    "mayContain": "",
+    "name": "ours. fruit drink apple spritz",
+    "packClaim": ""
+   }
   },
   {
    "code": "6055512",
@@ -113,7 +203,16 @@
    "size": "1.5L",
    "pct": 35,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "ours.",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Juice from Concentrate 51% ((Apple 43%), (Blackcurrant 8%)) Carbonated Water, Sugar, Natural Flavours, Acidity Regulator (Citric Acid), Antioxidant (Ascorbic Acid) Preservatives (202, 211)",
+    "mayContain": "",
+    "name": "ours. fruit drink blackcurrant burst",
+    "packClaim": ""
+   }
   },
   {
    "code": "6055294",
@@ -123,7 +222,16 @@
    "size": "1.5L",
    "pct": 35,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "ours. bubbly",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Carbonated Lemon Juice from Concentrate (99%), Nat ural Flavour, Acidity Regulator (Malic Acid), Anti oxidant (Ascorbic Acid)",
+    "mayContain": "",
+    "name": "ours. bubbly fruit drink lemon pop",
+    "packClaim": ""
+   }
   },
   {
    "code": "124322",
@@ -133,7 +241,16 @@
    "size": "1L",
    "pct": 27,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "gatorade",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Water, Food Acids (330, 331), Flavour, Sodium Chloride, Monopotassium Phosphate, Sweeteners (955, 950), Modified Starch (1450), Colour  (129)",
+    "mayContain": "",
+    "name": "gatorade sports drink no sugar berry",
+    "packClaim": "During exercise drink between 200ml-1000ml per hour. Fluid and carbohydrate replacement needs will differ by individual., Electrolytes + no sugar, Electrolytes for enhanced hydration helps replace what you lose in sweat, Formulated beverage, Rehydrate replenish"
+   }
   },
   {
    "code": "799682",
@@ -143,7 +260,16 @@
    "size": "1L",
    "pct": 27,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "gatorade",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Water, Sucrose, Glucose, Food Acids (330, 331), Monopotassium Phosphate, Sodium Chloride, Flavour, Colours (129, 133)",
+    "mayContain": "",
+    "name": "gatorade sports drink fierce berry",
+    "packClaim": "During at least 60 minutes of strenuous exercise, drink between 200ml-1000ml per hour. Fluid and carbohydrate replacement needs will differ by individual., Flavoured electrolyte drink, Scientifically formulated to help replace what you lose in sweat - Fluids to help replace what you sweat out; Electrolytes to aid in rehydration, The sports drink backed by over 50 years of scientific research"
+   }
   },
   {
    "code": "279291",
@@ -153,7 +279,16 @@
    "size": "420g",
    "pct": 31,
    "department": "Pantry",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "wattie's",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Tomato Pure (83%), Garden Vegetables (13%) (Onion, Celery, Courgettes, Red Capsicum), Sugar, Maize Starch, Salt, Seasoning Blend, Herbs, Food Acid (Citric Acid).",
+    "mayContain": "",
+    "name": "wattie's pasta sauce garden vegetable",
+    "packClaim": "No Added Flavours;No Added Preservatives;"
+   }
   },
   {
    "code": "279288",
@@ -163,7 +298,16 @@
    "size": "420g",
    "pct": 31,
    "department": "Pantry",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "wattie's",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Tomato Pure (90%), Onion, Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano, Basil), Food Acid (Citric Acid). Contains a total of 96% vegetables.",
+    "mayContain": "",
+    "name": "wattie's pasta sauce original",
+    "packClaim": "No Added Preservatives;No Added Flavours;"
+   }
   },
   {
    "code": "123966",
@@ -173,7 +317,16 @@
    "size": "1L",
    "pct": 27,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "gatorade",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Water, Food Acids (330, 331), Sodium Chloride, Monopotassium Phosphate, Modified Starch (1450), Sweeteners (955, 950), Flavour, Colour  (133)",
+    "mayContain": "",
+    "name": "gatorade no sugar sports drink glacier freeze",
+    "packClaim": "Electrolytes + no sugar, Electrolytes for enhanced hydration helps replace what you lose in sweat, No sugar, Rehydrate replenish"
+   }
   },
   {
    "code": "279301",
@@ -183,7 +336,16 @@
    "size": "420g",
    "pct": 31,
    "department": "Dinner",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "wattie's",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Tomato Pure (90%), Onion, Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano), Food Acid (Citric Acid).  Contains a total of 96% vegetables.",
+    "mayContain": "",
+    "name": "wattie's pasta sauce tomato & herb",
+    "packClaim": "No Added Artificial Flavour;No Added Preservatives;"
+   }
   },
   {
    "code": "279296",
@@ -193,7 +355,16 @@
    "size": "420g",
    "pct": 31,
    "department": "Dinner",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "wattie's",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Tomato Pure (88%), Onion, Garlic (3.0%), Sugar, Maize Starch, Salt, Seasoning Blend, Herbs (Including Oregano), Food Acid (Citric Acid).Contains a total of 96% vegetables.",
+    "mayContain": "",
+    "name": "wattie's pasta sauce garlic",
+    "packClaim": "No Added Preservatives;No Added Flavours;"
+   }
   },
   {
    "code": "799681",
@@ -203,7 +374,16 @@
    "size": "1L",
    "pct": 27,
    "department": "Drinks",
-   "details": null
+   "details": {
+    "allergens": "",
+    "brand": "gatorade",
+    "descriptionVegan": [],
+    "fetched": "2026-12-01",
+    "ingredients": "Water, Sucrose, Glucose, Food Acids (330, 331), Monopotassium Phosphate, Sodium Chloride, Flavour, Colour  (133)",
+    "mayContain": "",
+    "name": "gatorade sports drink blue bolt",
+    "packClaim": "Flavoured electrolyte drink, Gatorade - the #1 sports drink on the planet, Official hydration partner of the All Blacks, Rehydrate, replenish, refuel, Scientifically formulated to help replace what you lose when you sweat - Fluids and electrolytes to promote rehydration; Carbohydrates to refuel working muscles; The only sports drink backed by over 50 years of scientific research"
+   }
   },
   {
    "code": "264495",
