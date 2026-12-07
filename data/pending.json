@@ -3,7 +3,7 @@
   "from": "2026-12-07",
   "to": "2026-12-13"
  },
- "count": 80,
+ "count": 71,
  "rows": [
   {
    "code": "6057335",
@@ -306,44 +306,6 @@
    "details": null
   },
   {
-   "code": "83563",
-   "slug": "heinz-tomato-ketchup",
-   "name": "heinz tomato ketchup",
-   "brand": "heinz",
-   "size": "500mL bottLe",
-   "pct": 31,
-   "department": "Pantry",
-   "details": {
-    "allergens": "",
-    "brand": "heinz",
-    "descriptionVegan": [],
-    "fetched": "2026-10-11",
-    "ingredients": "Concentrated Tomatoes (Contains 167g of Tomatoes per 100mL), Sugar, Concentrated Vinegar, Salt, Natural Flavour, Spice. Contains 72% Concentrated Tomatoes.",
-    "mayContain": "",
-    "name": "heinz tomato ketchup ",
-    "packClaim": "No Added Preservatives;No Added Artificial Flavour;"
-   }
-  },
-  {
-   "code": "607577",
-   "slug": "heinz-ketchup-tomato-less-sugar",
-   "name": "heinz ketchup tomato less sugar",
-   "brand": "heinz",
-   "size": "500mL",
-   "pct": 31,
-   "department": "Pantry",
-   "details": {
-    "allergens": "",
-    "brand": "heinz",
-    "descriptionVegan": [],
-    "fetched": "2026-10-11",
-    "ingredients": "Concentrated Tomatoes (Contains 208g of Tomatoes per 100mL), Vinegar, Sugar, Salt, Spice & Herb Extracts (Contain Garlic), Sweetener (Steviol Glycosides), Spice. Contains 79% Concentrated Tomatoes.",
-    "mayContain": "",
-    "name": "heinz ketchup tomato less sugar",
-    "packClaim": "50% less added sugar & salt - Contains 50% less added sugar and salt than the regular Heinz tomato ketchup 500mL, It's our sun ripened tomatoes, along with our passion & knowledge that give our recipe its unique flavour. Now you can enjoy the unmistakable taste of Heinz Tomato Ketchup with 50% less added sugar & salt- Contains 50% less added sugar and salt than the regular Heinz tomato ketchup 500mL, Naturally sweetened with extracts of the stevia leaf, No artificial colours, No artificial flavours, No artificial sweeteners, No preservatives"
-   }
-  },
-  {
    "code": "6018461",
    "slug": "indian-heritage-samosas-jumbo-punjabi",
    "name": "indian heritage samosas jumbo punjabi",
@@ -414,49 +376,9 @@
    "details": null
   },
   {
-   "code": "710014",
-   "slug": "so-good-almond-milk-original",
-   "name": "so good almond milk original",
-   "brand": "so good",
-   "size": "1L carton",
-   "pct": 26,
-   "department": "Fridge & Deli",
-   "details": null
-  },
-  {
-   "code": "793384",
-   "slug": "so-good-almond-coconut-milk-unsweetened",
-   "name": "so good almond & coconut milk unsweetened",
-   "brand": "so good",
-   "size": "1L carton",
-   "pct": 26,
-   "department": "Fridge & Deli",
-   "details": null
-  },
-  {
-   "code": "6021066",
-   "slug": "sanitarium-so-good-extra-creamy-almond",
-   "name": "sanitarium so good extra creamy almond",
-   "brand": "sanitarium",
-   "size": "1L",
-   "pct": 26,
-   "department": "Pantry",
-   "details": null
-  },
-  {
    "code": "744490",
    "slug": "so-good-almond-milk-unsweetened",
    "name": "so good almond milk unsweetened",
-   "brand": "so good",
-   "size": "1L carton",
-   "pct": 26,
-   "department": "Fridge & Deli",
-   "details": null
-  },
-  {
-   "code": "781141",
-   "slug": "so-good-almond-milk-vanilla",
-   "name": "so good almond milk vanilla",
    "brand": "so good",
    "size": "1L carton",
    "pct": 26,
@@ -481,16 +403,6 @@
    "size": "1L",
    "pct": 27,
    "department": "Drinks",
-   "details": null
-  },
-  {
-   "code": "204544",
-   "slug": "ryvita-crispbread-original-rye",
-   "name": "ryvita crispbread original rye",
-   "brand": "ryvita",
-   "size": "250g",
-   "pct": 31,
-   "department": "Pantry",
    "details": null
   },
   {
@@ -590,16 +502,6 @@
    "brand": "barilla",
    "size": "500g",
    "pct": 42,
-   "department": "Pantry",
-   "details": null
-  },
-  {
-   "code": "6056701",
-   "slug": "popcorners-corn-snacks-cinnamon-crunch",
-   "name": "popcorners corn snacks cinnamon crunch",
-   "brand": "popcorners",
-   "size": "130g",
-   "pct": 36,
    "department": "Pantry",
    "details": null
   },
@@ -801,16 +703,6 @@
    "size": "750mL",
    "pct": 36,
    "department": "Drinks",
-   "details": null
-  },
-  {
-   "code": "6062231",
-   "slug": "oreo-biscuits-original-double-stuff",
-   "name": "oreo biscuits original double stuff",
-   "brand": "oreo",
-   "size": "136g",
-   "pct": 36,
-   "department": "Pantry",
    "details": null
   },
   {
