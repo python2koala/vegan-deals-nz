@@ -617,6 +617,18 @@
    "status": "verified",
    "url": "https://majans.co.nz/bhuja/"
   },
+  "204544": {
+   "brand": "Ryvita",
+   "cat": "s",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "",
+   "name": "Crispbread Original Rye",
+   "note": "Ryvita's official site lists Original crispbread under \"Our Vegan Products\"; ingredients are rye flour and salt.",
+   "src": "Ryvita (manufacturer)",
+   "status": "verified",
+   "url": "https://ryvita.co.uk/about-us/our-vegan-products/"
+  },
   "205450": {
    "brand": "Massel",
    "cat": "p",
@@ -2809,6 +2821,18 @@
    "status": "no",
    "url": ""
   },
+  "6021066": {
+   "brand": "So Good",
+   "cat": "p",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "",
+   "name": "Extra Creamy Almond Milk",
+   "note": "So Good's Extra Creamy Almond product page lists \"Vegan friendly\".",
+   "src": "So Good (manufacturer)",
+   "status": "verified",
+   "url": "https://sogood.com.au/products/almond-milks/Extra%20Creamy-1L"
+  },
   "6021871": {
    "brand": "Nescafé",
    "cat": "c",
@@ -3217,6 +3241,18 @@
    "status": "no",
    "url": ""
   },
+  "6056701": {
+   "brand": "PopCorners",
+   "cat": "s",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "milk",
+   "name": "Corn Snacks Cinnamon Crunch",
+   "note": "PopCorners FAQ: \"there are no PopCorners products that are classified as vegan\"; Cinnamon Crunch lists buttermilk.",
+   "src": "PopCorners (manufacturer)",
+   "status": "no",
+   "url": "https://www.popcorners.com/faqs/are-popcorners-vegan-0"
+  },
   "6056794": {
    "brand": "Sour Patch Kids",
    "cat": "s",
@@ -3384,6 +3420,18 @@
    "src": "Pringles (manufacturer)",
    "status": "verified",
    "url": "https://www.pringles.com/au/products/grab-and-go/pringles-hot-spicy-flavour-53g.html"
+  },
+  "6062231": {
+   "brand": "Oreo",
+   "cat": "s",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "milk",
+   "name": "Biscuits Original Double Stuff",
+   "note": "Oreo's FAQ lists Double Stuff under \"Suitable for Lacto-Vegetarians (may contain milk)\", not among its vegan friendly products.",
+   "src": "Oreo (manufacturer)",
+   "status": "no",
+   "url": "https://www.oreo.com.au/faqs"
   },
   "6062262": {
    "brand": "Oreo",
@@ -3640,12 +3688,12 @@
   "607577": {
    "brand": "Heinz",
    "cat": "p",
-   "checked": "2026-10-11",
+   "checked": "2026-12-07",
    "flags": [],
    "mayContain": "",
-   "name": "Ketchup Tomato Less Sugar",
+   "name": "Tomato Ketchup Less Sugar",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
-   "src": "",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
@@ -4433,6 +4481,18 @@
    "status": "no",
    "url": ""
   },
+  "710014": {
+   "brand": "So Good",
+   "cat": "b",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "",
+   "name": "Almond Milk Original",
+   "note": "So Good NZ's product page lists \"Vegan friendly\"; all ingredients are of non-animal origin.",
+   "src": "So Good (manufacturer)",
+   "status": "verified",
+   "url": "https://sogood.co.nz/products/almond-milks/Original-1L"
+  },
   "713923": {
    "brand": "Mountain Dew",
    "cat": "d",
@@ -4901,6 +4961,18 @@
    "status": "no",
    "url": ""
   },
+  "781141": {
+   "brand": "So Good",
+   "cat": "b",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "",
+   "name": "Almond Milk Vanilla",
+   "note": "So Good NZ's product page lists \"Vegan friendly\".",
+   "src": "So Good (manufacturer)",
+   "status": "verified",
+   "url": "https://sogood.co.nz/products/almond-milks/Vanilla-1L"
+  },
   "781884": {
    "brand": "Hubbards",
    "cat": "p",
@@ -5008,6 +5080,18 @@
    "src": "Jed's (manufacturer)",
    "status": "verified",
    "url": "https://www.jedscoffee.co.nz/contact/"
+  },
+  "793384": {
+   "brand": "So Good",
+   "cat": "b",
+   "checked": "2026-12-07",
+   "flags": [],
+   "mayContain": "",
+   "name": "Almond & Coconut Milk Unsweetened",
+   "note": "So Good NZ's product page lists \"Vegan friendly\".",
+   "src": "So Good (manufacturer)",
+   "status": "verified",
+   "url": "https://sogood.co.nz/products/almond-milks/Almond-&-Coconut-1L"
   },
   "795295": {
    "brand": "Mutti",
@@ -5386,12 +5470,12 @@
   "83563": {
    "brand": "Heinz",
    "cat": "p",
-   "checked": "2026-10-11",
+   "checked": "2026-12-07",
    "flags": [],
    "mayContain": "",
    "name": "Tomato Ketchup",
    "note": "No vegan confirmation found from the manufacturer, trusted sites or the Woolworths NZ pack claim.",
-   "src": "",
+   "src": "Woolworths NZ listing (pack claim)",
    "status": "no",
    "url": ""
   },
